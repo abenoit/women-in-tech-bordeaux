@@ -20,7 +20,7 @@ pictures:
 talks:
   - title: "Fresque du facteur humain"
     speakers:
-      - name: "Vanessa Stchogoleff"
+      - name: "Vanessa STCHOGOLEFF"
         picture: "vanessa-stchogoleff.jpeg"
         link: "https://www.linkedin.com/in/vanessa-stchogoleff%F0%9F%8D%93-4663a7198/"
     description: "Il s'agit d’un atelier d’intelligence collective immersif pour mieux comprendre les freins – et les moteurs – de nos comportements. En explorant nos émotions, nos biais cognitifs, nos contextes sociaux et nos mécanismes de défense, cette fresque nous aide à mieux saisir ce qui nous empêche ou nous pousse à agir."
