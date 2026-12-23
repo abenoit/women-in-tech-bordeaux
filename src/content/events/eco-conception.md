@@ -20,13 +20,13 @@ pictures:
 talks:
   - title: "Eco-conception numérique : la part mobile"
     speakers:
-      - name: "Delphine Bugner"
+      - name: "Delphine BUGNER"
         picture: "delphine-bugner.jpeg"
         link: "https://www.linkedin.com/in/delphine-bugner/"
     description: ""
   - title: "Vite un nouveau Bundler"
     speakers:
-      - name: "Florian Allainmat"
+      - name: "Florian ALLAIMAT"
         picture: "florian-allainmat.jpeg"
         link: "https://www.linkedin.com/in/florian-allainmat-8142aa89/"
     description: ""

@@ -29,7 +29,7 @@ talks:
       - name: "Coralie BROTEILLE"
         picture: "coralie-broteille.png"
         link: "https://www.linkedin.com/in/coralie-broteille/"
-      - name: "Anne-Laure Gaillard"
+      - name: "Anne-Laure GAILLARD"
         picture: "anne-laure-gaillard.jpeg"
         link: "https://www.linkedin.com/in/annelauregaillard/"
     description: ""
