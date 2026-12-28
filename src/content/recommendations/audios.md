@@ -21,4 +21,15 @@ items:
     recommendedBy:
       name: Amélie
       picture: "amelie.png"
+
+  - title: Les Meneuses
+    author: Chloé GIRARDIN
+    consultLink:
+      verb: Écouter le podcast
+      link: "https://podcast.ausha.co/les-meneuses"
+      platform: "Ausha"
+    thumbnail: meneuses.jpg
+    recommendedBy:
+      name: Noémie
+      picture: "noemie.png"
 ---
