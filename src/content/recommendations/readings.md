@@ -87,4 +87,26 @@ items:
     recommendedBy:
       name: Noémie
       picture: "noemie.png"
+
+  - title: "Mythes et meufs"
+    author: Blanche Sabbah
+    thumbnail: mythes_meufs.jpeg
+    consultLink:
+      verb: Acheter le livre
+      link: https://www.mollat.com/livres/2612404/blanche-sabbah-mythes-et-meufs
+      platform: "Mollat"
+    recommendedBy:
+      name: Noémie
+      picture: "noemie.png"
+
+  - title: "Téléréalité : la fabrique du sexisme"
+    author: Valérie Rey-Robert
+    thumbnail: fabrique_sexisme.jpeg
+    consultLink:
+      verb: Acheter le livre
+      link: https://www.mollat.com/livres/2604648/valerie-rey-robert-telerealite-la-fabrique-du-sexisme
+      platform: "Mollat"
+    recommendedBy:
+      name: Noémie
+      picture: "noemie.png"
 ---

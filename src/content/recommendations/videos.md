@@ -1,7 +1,7 @@
 ---
 items:
   - title: Pourquoi vous n'attirerez et ne retiendrez pas les femmes dans vos équipes tech !
-    author: Marcy Ericka Charollois
+    author: Marcy Ericka CHAROLLOIS
     consultLink:
       verb: Lire la vidéo
       link: "https://www.youtube.com/watch?v=0BsP06iB45Y"
@@ -12,7 +12,7 @@ items:
       picture: "noemie.png"
 
   - title: "Amenez l’égalité de genre dans votre entreprise : retour sur les actions menées par la Shororité !"
-    author: Laury MAURICE (shodo)
+    author: Laury MAURICE
     consultLink:
       verb: Lire la vidéo
       link: "https://www.youtube.com/watch?v=1pbc2MgxM2w"
@@ -67,7 +67,7 @@ items:
       picture: "noemie.png"
 
   - title: "Techno-autoritarisme et design persuasif : quels risques pour nos libertés ?"
-    author: Marcy Ericka Charollois
+    author: Marcy Ericka CHAROLLOIS
     consultLink:
       verb: Lire la vidéo
       link: "https://www.youtube.com/watch?v=5Qeo1zYbkOM"
@@ -84,6 +84,28 @@ items:
       link: "https://www.arte.tv/fr/videos/RC-022998/toutes-musclees/"
       platform: "Arte"
     thumbnail: "toutes-musclees.jpg"
+    recommendedBy:
+      name: Noémie
+      picture: "noemie.png"
+
+  - title: "Une femme sur deux quitte la tech, alors qu'est-ce que je fais encore là ?"
+    author: Anais HUET
+    consultLink:
+      verb: Lire la vidéo
+      link: "https://www.youtube.com/watch?v=cXTS5580eF4"
+      platform: "YouTube"
+    thumbnail: "femme_quitte_la_tech.jpg"
+    recommendedBy:
+      name: Noémie
+      picture: "noemie.png"
+
+  - title: "Réinventer les masculinités, un chemin vers plus d’inclusion dans la tech"
+    author: Nathan CASTELEIN
+    consultLink:
+      verb: Lire la vidéo
+      link: "https://www.youtube.com/watch?v=KYGdVfMZ0g4"
+      platform: "YouTube"
+    thumbnail: "reinventer_masculinites.jpg"
     recommendedBy:
       name: Noémie
       picture: "noemie.png"
